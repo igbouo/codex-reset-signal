@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T23:44:40.498Z",
+  "updatedAt": "2026-12-02T18:35:07.585Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T23:44:40.291Z",
-    "lastSuccessAt": "2026-12-01T23:44:40.291Z",
-    "lastRunStatus": "checked-9-posts"
+    "lastCheckedAt": "2026-12-02T18:35:07.371Z",
+    "lastSuccessAt": "2026-12-02T18:35:07.371Z",
+    "lastRunStatus": "checked-8-posts"
   },
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
-    "postCreatedAt": "2026-12-01T06:24:19.000Z"
+    "id": "2128186557094097294",
+    "text": "@rezoundous 👀",
+    "url": "https://x.com/thsottiaux/status/2128186557094097294",
+    "postCreatedAt": "2026-12-02T17:56:29.000Z"
   },
   "latest": {
     "reset": {
@@ -71,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+      "id": "2127987172976529572",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postCreatedAt": "2026-12-02T04:44:12.000Z",
+      "detectedAt": "2026-12-02T18:35:07.371Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Tomorrow, we reset again",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Tomorrow, we reset again",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
@@ -556,32 +582,6 @@
             "start": null,
             "end": null,
             "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "ed5d41aa8bfe4c73cc891ac09420b29bbe0115dd803c2ce9430be134be21cf44",
-      "id": "2112798407928713717",
-      "text": "@theo I demand a reset",
-      "url": "https://x.com/thsottiaux/status/2112798407928713717",
-      "postCreatedAt": "2026-10-21T06:49:29.000Z",
-      "detectedAt": "2026-10-21T07:30:35.929Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@theo I demand a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@theo I demand a reset",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
