@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T18:24:14.840Z",
+  "updatedAt": "2026-12-23T23:22:50.852Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T18:24:14.835Z",
-    "lastSuccessAt": "2026-12-23T18:24:14.835Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-23T23:22:50.842Z",
+    "lastSuccessAt": "2026-12-23T23:22:50.842Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2135615064686363040",
-    "text": "@lucas_builds https://t.co/0EnggJ1HZH",
-    "url": "https://x.com/thsottiaux/status/2135615064686363040",
-    "postCreatedAt": "2026-12-23T05:54:43.000Z"
+    "id": "2135873593020199358",
+    "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+    "url": "https://x.com/thsottiaux/status/2135873593020199358",
+    "postCreatedAt": "2026-12-23T23:02:01.000Z"
   },
   "latest": {
     "reset": {
