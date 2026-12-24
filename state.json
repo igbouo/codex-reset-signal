@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2135873593020199358",
-  "lastCheckedAt": "2026-12-23T23:22:50.842Z",
-  "lastSuccessAt": "2026-12-23T23:22:50.842Z",
-  "lastRunStatus": "checked-5-posts",
-  "postsScanned": 771,
+  "sinceId": "2135894450614550969",
+  "lastCheckedAt": "2026-12-24T03:33:44.773Z",
+  "lastSuccessAt": "2026-12-24T03:33:44.773Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 773,
   "matches": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "canonicalId": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "createdAt": "2026-12-24T00:24:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "media": [],
+      "detectedAt": "2026-12-24T03:33:44.773Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-24T03:33:44.776Z"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -563,34 +592,6 @@
         }
       ],
       "notifiedAt": "2026-10-26T10:26:17.132Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "684703fff5bf0ff96aef635fdc05aac74b5ffbb3d960bb7653f5e4b04cc9f41b",
-      "id": "2114588174249071102",
-      "text": "Day 21/ Wonder what happens the remaining seven days. But today is a reset.",
-      "createdAt": "2026-10-26T05:21:22.000Z",
-      "url": "https://x.com/thsottiaux/status/2114588174249071102",
-      "media": [],
-      "detectedAt": "2026-10-26T10:26:16.817Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "But today is a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "But today is a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-26T10:26:16.884Z",
       "channels": [
         "github-actions",
         "email"
@@ -1369,23 +1370,17 @@
     "2135836404206977379": "78e868040b37089f1bfabe04a2a8e52c4341cdcb1c469023a6c37668425e0054",
     "2135837162646167813": "2384ac54d6a54a75924cf4b7f3faa206ff531667d16192eb7ce6b378154e688d",
     "2135870320909381660": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
-    "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f"
+    "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
+    "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
+    "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5"
   },
   "latestObservedPost": {
-    "id": "2135873593020199358",
-    "canonicalId": "2135873593020199358",
-    "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
-    "createdAt": "2026-12-23T23:02:01.000Z",
-    "url": "https://x.com/thsottiaux/status/2135873593020199358",
-    "media": [
-      {
-        "mediaKey": "2135873089011662848",
-        "type": "photo",
-        "url": "https://pbs.twimg.com/media/HaQlQhPbQAA8JnQ.jpg?name=orig",
-        "previewImageUrl": null,
-        "altText": null
-      }
-    ]
+    "id": "2135894450614550969",
+    "canonicalId": "2135894450614550969",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "createdAt": "2026-12-24T00:24:54.000Z",
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "media": []
   },
   "eventParserVersion": 5
 }
