@@ -4,15 +4,14 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2135894450614550969",
-  "lastCheckedAt": "2026-12-24T03:33:44.773Z",
-  "lastSuccessAt": "2026-12-24T03:33:44.773Z",
-  "lastRunStatus": "checked-2-posts",
+  "lastCheckedAt": "2026-12-24T10:53:31.691Z",
+  "lastSuccessAt": "2026-12-24T10:53:31.691Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 773,
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
-      "canonicalId": "2135894450614550969",
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
       "createdAt": "2026-12-24T00:24:54.000Z",
       "url": "https://x.com/thsottiaux/status/2135894450614550969",
@@ -32,11 +31,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-24T03:33:44.776Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-24T03:33:44.776Z"
+      ]
     },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
