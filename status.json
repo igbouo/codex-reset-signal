@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:38:17.422Z",
+  "updatedAt": "2026-12-30T01:37:32.322Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-28T22:27:07.805Z",
-    "lastSuccessAt": "2026-12-28T22:27:07.805Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-30T01:37:31.896Z",
+    "lastSuccessAt": "2026-12-30T01:37:31.896Z",
+    "lastRunStatus": "checked-8-posts"
   },
   "latestObservedPost": {
-    "id": "2137338978378641753",
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
-    "postCreatedAt": "2026-12-28T00:04:56.000Z"
+    "id": "2138086935554113935",
+    "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+    "url": "https://x.com/thsottiaux/status/2138086935554113935",
+    "postCreatedAt": "2026-12-30T01:37:03.000Z"
   },
   "latest": {
     "reset": {
-      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-      "id": "2136995950824673692",
-      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-      "url": "https://x.com/thsottiaux/status/2136995950824673692",
-      "postCreatedAt": "2026-12-27T01:21:52.000Z",
-      "detectedAt": "2026-12-27T01:59:37.251Z",
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-30T01:37:31.896Z",
       "events": [
         {
           "type": "reset",
-          "status": "completed",
-          "evidence": "Plus reset got a bit stuck, but done now",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-27T01:21:52.000Z",
-            "end": null,
-            "evidence": "now"
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
       ],
@@ -70,6 +71,57 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-30T01:37:31.896Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "postCreatedAt": "2026-12-28T23:03:48.000Z",
+      "detectedAt": "2026-12-30T01:37:31.716Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -539,58 +591,6 @@
             "end": null,
             "evidence": "@TokenGremlin I demand a banked reset",
             "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "d880250cf53c9de3e43d0999b11779dbb682ffcabbab23287ce69a74332d8e6a",
-      "id": "2116405414921384099",
-      "text": "Day 26/ You can now easily switch between multiple accounts on mobile, and coming soon to desktop too. Next two days will be resets… banked… do with this what you may 👀.\n\nhttps://t.co/iQxsqbuk0f",
-      "url": "https://x.com/thsottiaux/status/2116405414921384099",
-      "postCreatedAt": "2026-10-31T05:42:26.000Z",
-      "detectedAt": "2026-10-31T06:19:42.263Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Next two days will be resets… banked… do with this what you may 👀",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Next two days will be resets… banked… do with this what you may 👀",
-            "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "42d1e792306fc62d5d3a8413bd25a38fb4c9ab5d530f62bb7e39a9179dfffb0a",
-      "id": "2116256600436641887",
-      "text": "@claudeai Better announce 28 days of reset",
-      "url": "https://x.com/thsottiaux/status/2116256600436641887",
-      "postCreatedAt": "2026-10-30T19:51:06.000Z",
-      "detectedAt": "2026-10-30T20:58:56.405Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@claudeai Better announce 28 days of reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@claudeai Better announce 28 days of reset",
-            "note": "未形成明确的重置承诺或完成确认"
           }
         }
       ],
