@@ -1,38 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:57:58.601Z",
+  "updatedAt": "2027-01-01T12:30:42.367Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-31T02:57:32.442Z",
-    "lastSuccessAt": "2026-12-31T02:57:32.442Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2027-01-01T12:30:41.861Z",
+    "lastSuccessAt": "2027-01-01T12:30:41.861Z",
+    "lastRunStatus": "checked-16-posts"
   },
   "latestObservedPost": {
-    "id": "2138435659216089127",
-    "text": "@itssotsot OpenAI",
-    "url": "https://x.com/thsottiaux/status/2138435659216089127",
-    "postCreatedAt": "2026-12-31T00:42:46.000Z"
+    "id": "2138919977566765506",
+    "text": "@davis7 Theo started a lab?",
+    "url": "https://x.com/thsottiaux/status/2138919977566765506",
+    "postCreatedAt": "2027-01-01T08:47:16.000Z"
   },
   "latest": {
     "reset": {
-      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
-      "id": "2137714741552595054",
-      "text": "@mgeorgi We will reset again tomorrow",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "postCreatedAt": "2026-12-29T00:58:05.000Z",
-      "detectedAt": "2026-12-30T01:37:31.896Z",
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-01T12:30:41.860Z",
       "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
         {
           "type": "reset",
           "status": "scheduled",
-          "evidence": "@mgeorgi We will reset again tomorrow",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
           "time": {
             "kind": "date",
-            "start": "2026-12-29T08:58:05.000Z",
-            "end": "2026-12-30T08:58:05.000Z",
-            "evidence": "tomorrow",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
             "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
@@ -71,6 +95,108 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postCreatedAt": "2027-01-01T01:10:43.000Z",
+      "detectedAt": "2027-01-01T12:30:41.861Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+      "id": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "postCreatedAt": "2026-12-31T05:36:44.000Z",
+      "detectedAt": "2027-01-01T12:30:41.861Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@Cowsep Tomorrow = Reset",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@Cowsep Tomorrow = Reset",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-01T12:30:41.860Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
@@ -512,84 +638,6 @@
             "start": null,
             "end": null,
             "evidence": "Perhaps also a good time for a banked reset",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "a6fabd09590cac47be5bd963153253f6474ae46827adab01a0182a0b02185c1d",
-      "id": "2120410006273380750",
-      "text": "It’s been a while without resets. Maybe I should come back out of the basement",
-      "url": "https://x.com/thsottiaux/status/2120410006273380750",
-      "postCreatedAt": "2026-11-11T06:55:15.000Z",
-      "detectedAt": "2026-11-11T10:52:23.746Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "It’s been a while without resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "It’s been a while without resets",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "968ea4e2d85d2fccdde068e8c8c332ee6bf0c9be3748cd7bfc83a6b8dbfa8074",
-      "id": "2119308687676432672",
-      "text": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it.",
-      "url": "https://x.com/thsottiaux/status/2119308687676432672",
-      "postCreatedAt": "2026-11-08T05:59:00.000Z",
-      "detectedAt": "2026-11-08T07:55:43.856Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "6a0352a666b5c4ffc34f77971b93a57597a5bdeb2dead2d594cb6421abdce663",
-      "id": "2116942192497533418",
-      "text": "@TokenGremlin I demand a banked reset",
-      "url": "https://x.com/thsottiaux/status/2116942192497533418",
-      "postCreatedAt": "2026-11-01T17:15:24.000Z",
-      "detectedAt": "2026-11-01T20:45:13.227Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@TokenGremlin I demand a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@TokenGremlin I demand a banked reset",
             "note": "原文没有可确定的时间"
           }
         }
