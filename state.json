@@ -3,16 +3,44 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138919977566765506",
-  "lastCheckedAt": "2027-01-01T12:30:41.861Z",
-  "lastSuccessAt": "2027-01-01T12:30:41.861Z",
-  "lastRunStatus": "checked-16-posts",
-  "postsScanned": 834,
+  "sinceId": "2139094921131041121",
+  "lastCheckedAt": "2027-01-01T20:23:55.394Z",
+  "lastSuccessAt": "2027-01-01T20:23:55.394Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 837,
   "matches": [
+    {
+      "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+      "id": "2139094921131041121",
+      "canonicalId": "2139094921131041121",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "createdAt": "2027-01-01T20:22:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "media": [],
+      "detectedAt": "2027-01-01T20:23:55.394Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2027-01-01T20:23:55.397Z"
+    },
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
       "id": "2138805081932001443",
-      "canonicalId": "2138805081932001443",
       "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
       "createdAt": "2027-01-01T01:10:43.000Z",
       "url": "https://x.com/thsottiaux/status/2138805081932001443",
@@ -32,16 +60,15 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T12:30:42.224Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2027-01-01T12:30:42.224Z"
+      ]
     },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
-      "canonicalId": "2138509638547222619",
       "text": "@Cowsep Tomorrow = Reset",
       "createdAt": "2026-12-31T05:36:44.000Z",
       "url": "https://x.com/thsottiaux/status/2138509638547222619",
@@ -61,16 +88,15 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T12:30:42.070Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2027-01-01T12:30:42.070Z"
+      ]
     },
     {
       "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
       "id": "2138488687654748540",
-      "canonicalId": "2138488687654748540",
       "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
       "createdAt": "2026-12-31T04:13:28.000Z",
       "url": "https://x.com/thsottiaux/status/2138488687654748540",
@@ -114,11 +140,11 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T12:30:41.868Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2027-01-01T12:30:41.868Z"
+      ]
     },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -587,34 +613,6 @@
         }
       ],
       "notifiedAt": "2026-11-12T22:25:22.579Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "c579a4bdbfd63ee59b12e3cbf573c888c235cf951566a35314f55135a2a37573",
-      "id": "2120410480204525936",
-      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
-      "createdAt": "2026-11-11T06:57:08.000Z",
-      "url": "https://x.com/thsottiaux/status/2120410480204525936",
-      "media": [],
-      "detectedAt": "2026-11-11T10:52:23.775Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Perhaps also a good time for a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Perhaps also a good time for a banked reset",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-11T10:52:23.958Z",
       "channels": [
         "github-actions",
         "email"
@@ -1456,14 +1454,17 @@
     "2138880492208574536": "f647428c79c08aa439a2239b2ea44b20526eeed0b8ec58a138dcd0867f5c383b",
     "2138880616880095266": "4e965c9f79ed5e14b91670073f64eaba02204228d1822a6bf1e4304c2d2a2d56",
     "2138881242385063951": "86123072f1f16d98c26b0bc9376a8e055319b836cae3e35f678502d5be25d87a",
-    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a"
+    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a",
+    "2139094543618515440": "b316b3c2c38aa0c4ed150edbe5209261f85fb89385e935759aeebb91ae36490d",
+    "2139094703127871618": "c7ac821fde521a4e01ec4b4b1ab787e671e268f9259662650f53e96f5b7deb59",
+    "2139094921131041121": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28"
   },
   "latestObservedPost": {
-    "id": "2138919977566765506",
-    "canonicalId": "2138919977566765506",
-    "text": "@davis7 Theo started a lab?",
-    "createdAt": "2027-01-01T08:47:16.000Z",
-    "url": "https://x.com/thsottiaux/status/2138919977566765506",
+    "id": "2139094921131041121",
+    "canonicalId": "2139094921131041121",
+    "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+    "createdAt": "2027-01-01T20:22:26.000Z",
+    "url": "https://x.com/thsottiaux/status/2139094921131041121",
     "media": []
   },
   "eventParserVersion": 5
